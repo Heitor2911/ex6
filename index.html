@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Geek</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <div id="game">
+            <h1 id="question">Carregando pergunta...</h1>
+            <div id="options" class="options-grid"></div>
+            <div id="feedback" class="hidden"></div>
+        </div>
+
+        <div id="result-screen" class="hidden">
+            <h1>Fim de Jogo!</h1>
+            <p>Sua pontuação final foi:</p>
+            <div id="final-score">0</div>
+            <button onclick="location.reload()">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
